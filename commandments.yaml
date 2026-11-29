@@ -1,6 +1,8 @@
 - step: '1'
   category: Repenting & Seeking Forgiveness of Sin
   title_en: Repent and believe the gospel
+  quote: God’s love is so real that He created you to prove it.
+  quote_source: Nick Vujicic
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -422,6 +424,10 @@
     bible_ref_ot_rambam_title: To know that G-d exists
     bible_ref_author: HEERE
     bible_ref_type: otlaw
+  questions:
+  - Are you cold, lukewarm or hot? Do you have an earnestly desire to follow Jesus to glorify your Father in heaven with your whole life?
+  - Share your testimony!
+  - With which other christians would you like to walk through all the commandments?
 - step: '2'
   category: New Birth, Resurrection & Deliverance / Salvation
   title_en: Get baptized
@@ -566,9 +572,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Peter
     bible_ref_type: study
+  questions:
+  - Did you already get baptized?
+  - Tell each other your testimony why you got baptized
 - step: '3'
   category: The Word and Will of God & Messiah
   title_en: Follow Me
+  quote: We follow to find out
+  quote_source: Risen (movie 2016, Peter)
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -752,10 +763,15 @@
     bible_ref_ot_rambam_title: To imitate His good and upright ways
     bible_ref_author: Moses
     bible_ref_type: otlaw
+  questions:
+  - What helps you to follow Jesus, and stay close to Him?
+  - What prevents you in following Jesus?
 - step: '4'
   category: Spiritual Gifts
   title_en: Therefore bear fruits worthy of repentance
   title_negative_en: He cuts off every branch in me that bears no fruit
+  quote: Vision without action is just a dream, action without vision just passes the time, and vision with action can change the world.
+  quote_source: Nelson Mandela
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -960,10 +976,15 @@
     bible_ref_ot_rambam_title: To be fruitful and multiply
     bible_ref_author: HEERE
     bible_ref_type: otlaw
+  questions:
+  - Do you recognize any fruits in your life?
+  - Tell each other how you recognize their fruits
 - step: '5'
   category: Prayer & Worship
   title_en: You shall worship the LORD your God, and Him only you shall serve
   title_negative_en: No servant can serve two masters
+  quote: Worship is the activity of the human soul
+  quote_source: Louie Giglio
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -1224,24 +1245,13 @@
     bible_ref_ot_rambam_title: Not to hearken to one who prophesies in the name of an idol
     bible_ref_author: Moses
     bible_ref_type: otlaw
+  questions:
+  - What do you consider more important than the Lord Jesus?
+  - What is an idol to you?
 - step: '6'
   category: Evangelizing & Preaching
   title_en: Pray the Lord of the harvest to send out laborers into His harvest
   bible_refs:
-  - bible_ref: ''
-    bible_ref_positive_negative: ''
-    bible_ref_ot_nr: ''
-    bible_ref_ot_rambam_id: ''
-    bible_ref_ot_rambam_title: ''
-    bible_ref_author: ''
-    bible_ref_type: ''
-  - bible_ref: ''
-    bible_ref_positive_negative: ''
-    bible_ref_ot_nr: ''
-    bible_ref_ot_rambam_id: ''
-    bible_ref_ot_rambam_title: ''
-    bible_ref_author: ''
-    bible_ref_type: ''
   - bible_ref: ''
     bible_ref_positive_negative: ''
     bible_ref_ot_nr: ''
@@ -1256,6 +1266,20 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: JHN 4:35-38
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -1298,6 +1322,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Paul
     bible_ref_type: example
+  questions:
+  - Do you recognize any harvest in your life?
+  - What steps can you take to become a laborer for the harvest in your own life? Take time to pray for laborers in your city, nation, and around the world.
 - step: '7'
   category: Days & Seasons
   title_en: Take a day off in the week
@@ -1446,6 +1473,8 @@
 - step: '8'
   category: Evangelizing & Preaching
   title_en: Go into all the world and preach the gospel to every creature
+  quote: It is no use walking anywhere to preach unless our walking is our preaching
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -1755,10 +1784,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: David
     bible_ref_type: study
+  questions:
+  - Paul tells his own testimony to defend himself. Have you also shared your testimony to others to explain the gospel? What was their reaction?
+  - Who cares about our agenda for telling the world about Jesus?
 - step: '9'
   category: Humility & Pride
   title_en: Blessed are the poor in spirit, for theirs is the kingdom of heaven
   title_negative_en: Don’t rely on your own strenght
+  quote: Your successful past will block your visions of the future
+  quote_source: Joel A. Barker
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -1865,9 +1899,18 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Stephen
     bible_ref_type: example
+  - bible_ref: GAL 2:20
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: indirect
 - step: '10'
   category: Morality & Compassion
-  title_en: 'Blessed are they that mourn: for they shall be comforted'
+  title_en: Blessed are those who mourn, For they shall be comforted
+  quote: My life is not full despite disappointments, but because of them
+  quote_source: I Still Believe (2020 Movie)
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -1883,6 +1926,41 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: JOB 5:11
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Job
+    bible_ref_type: direct
   - bible_ref: PSA 119:136
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -1910,6 +1988,13 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Israel
+    bible_ref_type: direct
+  - bible_ref: 2CO 7:10
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
     bible_ref_type: direct
   - bible_ref: JAS 4:8-10
     bible_ref_positive_negative: positive
@@ -1960,6 +2045,27 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: indirect
+  - bible_ref: 2CO 4:8
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: indirect
+  - bible_ref: PHP 2:1-4
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: indirect
+  - bible_ref: 1TH 4:13-14
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: indirect
   - bible_ref: HEB 4:15-16
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -1981,6 +2087,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: duplicate
+  - bible_ref: 2SA 18:33
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: David
+    bible_ref_type: example
   - bible_ref: 2KI 22:19-20
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -2001,6 +2114,13 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: People in Nineveh
+    bible_ref_type: example
+  - bible_ref: ROM 7:24-26
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
     bible_ref_type: example
   - bible_ref: COL 1:24
     bible_ref_positive_negative: positive
@@ -2023,6 +2143,11 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Ben je wel eens verdrietig om zaken waarvan je denkt dat God ook verdrietig over is?
+  - Hoe kan verdriet jou dichter tot God brengen?
+  - Kun je voorbeeld noemen van oprecht verdriet over je eigen zonde?
+  - Zijn er zonden die je veroordeeld van anderen? Heb je dit wel eens vanuit diepe ontferming bij de troon van God gebracht? (Han 20:31)
 - step: '11'
   category: Instructing, Correcting, Rebuking & Judging
   title_en: 'Blessed are the meek: for they shall inherit the earth'
@@ -2062,7 +2187,7 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: David
     bible_ref_type: direct
-  - bible_ref: PSA 37:9-11
+  - bible_ref: PSA 37:8-11
     bible_ref_positive_negative: both
     bible_ref_ot_nr: ''
     bible_ref_ot_rambam_id: ''
@@ -2135,6 +2260,8 @@
 - step: '12'
   category: Godliness, Holiness & Righteousness
   title_en: 'Blessed are they which do hunger and thirst after righteousness: for they shall be filled'
+  quote: Therefore turn and live!
+  quote_source: Ezekiel 18:32
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -2437,9 +2564,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - I am what I do or I do what I am?
+  - Read the study bible references, what is righteousness according to these passages?
+  - What means righteousness for you?
 - step: '13'
   category: Charity, Provision, & Generosity
   title_en: 'Blessed are the merciful: for they shall obtain mercy'
+  quote: Start by doing what is necessary, then do what’s possible, and suddenly you are doing the impossible
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -2574,10 +2707,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: study
+  questions:
+  - During the day, do you pay attention for people around you who need help?
+  - When was the last time you were merciful?
 - step: '14'
   category: Godliness, Holiness & Righteousness
   title_en: 'Blessed are the pure in heart: for they shall see God'
   title_negative_en: Go, and sin no more
+  quote: While you are proclaiming peace with your lips, be careful to have it even more fully in your heart
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -2915,6 +3053,10 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Ask others, what kind of sins do they see with you?
+  - Pray for each other
+  - What sins do you want to get rid off?
 - step: '15'
   category: Engaging Our Enemies
   title_en: 'Blessed are the peacemakers: for they shall be called the children of God'
@@ -3034,6 +3176,8 @@
 - step: '16'
   category: Tribulation & Adversity
   title_en: 'Blessed are they which are persecuted for righteousness'' sake: for theirs is the kingdom of heaven.'
+  quote: The greater the struggle, the more glorious the triumph
+  quote_source: Nick Vujicic
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -3269,6 +3413,8 @@
 - step: '17'
   category: Prioritization & Acquisition of Wealth & Possessions
   title_en: 'Rejoice, and be exceeding glad: for great is your reward in heaven'
+  quote: Joy is a good feeling in the sool, produced by the holy spirit, as he causes us to see the beauty of Christ, in His Word and in His work
+  quote_source: John Piper
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -3469,6 +3615,8 @@
 - step: '18'
   category: Godliness, Holiness & Righteousness
   title_en: Have salt in yourselves, and have peace one with another
+  quote: Love is a fruit in season at all times, and within reach of every hand
+  quote_source: Mother Teresa
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -3561,9 +3709,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Abijah
     bible_ref_type: study
+  questions:
+  - Can you be graciously confrontational?
+  - Has sin corrupted your saltiness?
+  - Has your self-interest made you disinterested in transforming others?
 - step: '19'
   category: Godliness, Holiness & Righteousness
   title_en: Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven
+  quote: A single sunbeam is enough to drive away many shadows
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -3730,6 +3884,8 @@
   category: Ministering, Discipling & Teaching
   title_en: Whoever practices and teaches these commands will be called great in the kingdom of heaven
   title_negative_en: Do not set aside one of the least of these commands
+  quote: Jesus was not creating a new area of ethics here, He was simply drawing out implications in OT law.
+  quote_source: Roy. E. Gane
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -4169,6 +4325,8 @@
   category: Justice
   title_en: Don’t be angry at your brother without a cause. If you will be, reconcile as quickly as possible
   title_negative_en: Let not the sun go down upon your wrath
+  quote: A gentle answer turns away wrath, but a harsh word stirs up anger
+  quote_source: King Solomon
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -4292,6 +4450,8 @@
 - step: '22'
   category: Godliness, Holiness & Righteousness
   title_en: Eliminate any cause of temptation
+  quote: This book will keep you from sin, or sin will keep you from this book
+  quote_source: John Bunyan
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -4524,6 +4684,10 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How do you clothe yourself with the Lord Jesus? (Rom 13:14)
+  - What can you do about the cause to prevent specific temptations?
+  - What temptations do you struggle with?
 - step: '23'
   category: Marriage & Family
   title_en: Honor marriage
@@ -4739,10 +4903,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Wat zijn voor jullie de ingrediënten voor een goed huwelijk?
 - step: '24'
   category: Godliness, Holiness & Righteousness
   title_en: Keep your word
   title_negative_en: Swear not at all
+  quote: What you think influences what you speak and what you speak influences what you do
+  quote_source: Maarten Bruynes
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -4996,6 +5164,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Does your speaking suit your behavior?
+  - Is there a difference between your confession and your doing?
 - step: '25'
   category: Tribulation & Adversity
   title_en: Whosoever shall smite thee on thy right cheek, turn to him the other also
@@ -5127,10 +5298,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Can you recognize any examples in your life, where you did or dit not choose for doing the right thing, while the other didn’t deserve it?
 - step: '26'
   category: Charity, Provision, & Generosity
   title_en: Share goods with the needy
   title_negative_en: If anyone takes what belongs to you, do not demand it back
+  quote: For it is in giving that we receive
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -5412,10 +5587,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - When was the last time you were generous?
 - step: '27'
   category: Engaging Our Enemies
   title_en: Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you
   title_negative_en: Do not say, I’ll do to them as they have done to me
+  quote: Lord, make me an instrument of thy peace. Where there is hatred, let me sow love
+  quote_source: Francis of Assisi
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -5564,9 +5743,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Do you really want to be a follower of Jesus?
+  - Enemies are the people who God puts on your way which are hard for you to love. Who are enemies for you?
+  - Read 2 Kings 6:8-23, how does Elisha deal with his enemies? What do you learn from this?
 - step: '28'
   category: Godliness, Holiness & Righteousness
   title_en: Therefore you shall be perfect, just as your Father in heaven is perfect
+  quote: Vision without action is merely a dream. Action without vision just passes the time. Vision with action can change the world.
+  quote_source: Joel A. Barker
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -5708,6 +5893,10 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Job
     bible_ref_type: wisdom
+  questions:
+  - Do you have the idea that you are what God intended you to be?
+  - What would happen if you were as God intended?
+  - What would stop you from becoming the way you were meant to be?
 - step: '29'
   category: Charity, Provision, & Generosity
   title_en: Be generous (and fasten and pray) in secret
@@ -5810,9 +5999,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Are you disappointed when your works are not seen?
+  - Are your works wood or gold?
+  - What does the world miss when we are no longer here?
 - step: '30'
   category: Prayer & Worship
   title_en: Pray in faith according to the will of the Father
+  quote: Those who say, 'It can't be done,' are usually interrupted by others doing it.
+  quote_source: Joel A. Barker
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -6118,6 +6313,8 @@
 - step: '31'
   category: Neighbours & Brothers
   title_en: If you forgive men their trespasses, your heavenly Father will also forgive you
+  quote: Forgiveness is not an emotion. It is an act of the will.
+  quote_source: Corrie ten Boom
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -6252,9 +6449,16 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: example
+  questions:
+  - Are we prepared, out of love for Jesus, the Father and the other, to do what is necessary so that a relationship can be restored, to give satisfaction so that complete reconciliation becomes possible?
+  - Are we willing to forgive the other out of love for Jesus, the Father and the other, regardless of whether or not the other asks for forgiveness?
+  - Are we willing to give up our rights for reconciliation out of love for Jesus, the Father and the other?
+  - Are we willing to step into a conflict and be accountable for love for Jesus, the Father and the other and to ask forgiveness for all guilt in which we do or do not participate?
 - step: '32'
   category: Prayer & Worship
   title_en: Fast regularly
+  quote: Physical obedience brings spiritual release
+  quote_source: A & O Productions
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -6431,10 +6635,17 @@
     bible_ref_ot_rambam_title: To fast on Yom Kippur
     bible_ref_author: Moses
     bible_ref_type: otlaw
+  questions:
+  - Do you apply regular fasting in your life?
+  - For who did you fast?
+  - What could be a goal that you could fast for (together?)?
+  - Which way of fasting really costs you a piece of yourself?
 - step: '33'
   category: Prioritization & Acquisition of Wealth & Possessions
   title_en: Lay up for yourselves treasures in heaven
   title_negative_en: Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on
+  quote: if you own something you can't give up, you don't own it, it owns you
+  quote_source: Jim Elliott
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -6716,6 +6927,12 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How do you deal with tithes and voluntary offerings?
+  - How do you think you as a Christian should deal with saving or investing?
+  - Is there anything you could not give up?
+  - What are your treasures?
+  - Which of the 7 points mentioned by Alan Parr do you do/do not do and/or do you find difficult?
 - step: '34'
   category: Godliness, Holiness & Righteousness
   title_en: Seek first the kingdom of God and His righteousness, and all these things shall be added to you
@@ -6823,6 +7040,8 @@
   category: Instructing, Correcting, Rebuking & Judging
   title_en: First cast out the beam out of thine own eye; and then shalt thou see clearly to cast out the mote out of thy brother’s eye
   title_negative_en: Do not judge, or you too will be judged
+  quote: When a generation tolerates a sin, the next will celebrate it, and the generation after them won't even know it's a sin
+  quote_source: Unknown
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -6838,6 +7057,34 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: 2CH 19:10
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -6997,8 +7244,20 @@
     bible_ref_ot_nr: ''
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
-    bible_ref_author: Unknown
+    bible_ref_author: Solomon
     bible_ref_type: wisdom
+  - bible_ref: PRO 30:11-14
+    bible_ref_positive_negative: negative
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Solomon
+    bible_ref_type: wisdom
+  questions:
+  - Can we agree to disagree in all circumstances?
+  - How should we judge?
+  - What can we judge?
+  - What can’t we judge?
 - step: '36'
   category: The Word and Will of God & Messiah
   title_en: Seek, and you will find
@@ -7404,9 +7663,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - What is better? That others love you for who you are, or that others love you because they are loving people?
 - step: '39'
   category: The Word and Will of God & Messiah
   title_en: Strive to enter in at the strait gate
+  quote: if I fail, I try again, and again, and again if you fail are you going to try again?
+  quote_source: Nick Vujicic
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -7520,6 +7783,8 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How does your daily struggle look like?
 - step: '40'
   category: Tribulation & Adversity
   title_en: Beware of false prophets
@@ -7780,6 +8045,8 @@
 - step: '41'
   category: The Word and Will of God & Messiah
   title_en: Listen to Jesus, understand and obey
+  quote: When a man listens, God speaks. If a man obeys, God acts. When a man prays, God gives strength.
+  quote_source: Corrie ten Boom
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -8250,10 +8517,17 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - If you want to grow in applying your faith, what does that take?
+  - Once you know what He says, can you trust it?
+  - What keeps people away from God's Truth?
+  - What makes it difficult for you to listen, understand and obey?
 - step: '42'
   category: Spiritual Warfare
-  title_en: Be of good cheer
+  title_en: Be strong and courageous
   title_negative_en: Be not afraid
+  quote: Courage is when you overcome fear
+  quote_source: Nick Vujicic
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -8430,6 +8704,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How can you encourage a brother or sister today?
+  - What does your daily struggle look like?
 - step: '43'
   category: Morality & Compassion
   title_en: Be moved with inner compassion with the people around you
@@ -8651,10 +8928,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Job
     bible_ref_type: wisdom
+  questions:
+  - Can you read the following texts and examine what behavior or event occurred after Jesus was moved with compassion? John 11:33, 8:1-11, 14:31. Matt 18:27, 15:32, 9:36-38. Mark 8:2, 1:41, 5:1-20, 6:34. Luke 7:13, 10:33-35
 - step: '44'
   category: Godliness, Holiness & Righteousness
   title_en: Be wise as serpents and harmless as doves
   title_negative_en: Do not throw your pearls to pigs
+  quote: It's easier to fool people than to convince them that they have been fooled
+  quote_source: Mark Twain
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -8697,6 +8978,20 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
+    bible_ref_type: direct
+  - bible_ref: 1TH 5:19
+    bible_ref_positive_negative: both
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: direct
+  - bible_ref: 1PE 1:13
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Peter
     bible_ref_type: direct
   - bible_ref: GEN 1:1
     bible_ref_positive_negative: positive
@@ -8810,10 +9105,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How does biblical wisdom differ from worldly wisdom?
+  - When do you throw a pearl to a pig?
 - step: '45'
   category: God & Yeshua
-  title_en: Fear God
+  title_en: We are to reverently and lovingly fear God
   title_negative_en: Be not afraid of them that kill the body, and after that have no more that they can do
+  quote: True reverence for God does not question; it obeys!
+  quote_source: Jeroen Dorstijn
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -8829,6 +9129,20 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: DEU 13:4
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -8891,6 +9205,13 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Mary
+    bible_ref_type: direct
+  - bible_ref: ACT 5:11
+    bible_ref_positive_negative: both
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Peter
     bible_ref_type: direct
   - bible_ref: EXO 20:5-6
     bible_ref_positive_negative: both
@@ -9158,6 +9479,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  - bible_ref: PRO 3:7-8
+    bible_ref_positive_negative: both
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Solomon
+    bible_ref_type: wisdom
   - bible_ref: PRO 8:13
     bible_ref_positive_negative: both
     bible_ref_ot_nr: ''
@@ -9193,6 +9521,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Unknown
     bible_ref_type: wisdom
+  questions:
+  - What did you learn from the Bible how the fear of God is described?
+  - What does fear of God mean to you?
 - step: '46'
   category: Evangelizing & Preaching
   title_en: Tell to people boldly, what Jesus says to you
@@ -9359,9 +9690,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How bold is your witness?
 - step: '47'
   category: God & Yeshua
   title_en: Love God above all
+  quote: The worth and excellency of a soul is to be measured by the object of its love
+  quote_source: Henry Scougal
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -9457,6 +9792,8 @@
 - step: '48'
   category: The Word and Will of God & Messiah
   title_en: Deny yourself, take up a cross, and follow Jesus
+  quote: Suffering doesnt destroy faith, it refines it
+  quote_source: I Still Believe (2020 Movie)
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -9584,10 +9921,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Job
     bible_ref_type: wisdom
+  questions:
+  - Christ laid down His own life to eternally save yours. How does this good news empower you to deny yourself and follow Him?
+  - Will you give up your life to follow Christ?
 - step: '49'
   category: Charity, Provision, & Generosity
   title_en: Receive him whom I will send
   title_negative_en: It is a sin to despise one’s neighbor
+  quote: Darkness cannot drive out darkness, only the light can do that!
+  quote_source: Martin Luther King
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -9708,6 +10050,23 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: LUK 10:16
+    bible_ref_positive_negative: both
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Jesus
+    bible_ref_type: indirect
+  questions:
+  - In the film, Martin denies himself and follows Jesus by sharing the Gospel with sailors. What’s your response to his humble obedience?
+  - How far must we go to help, and at how great a cost?
 - step: '50'
   category: Evengelizing & Preaching
   title_en: Blessed is he who does not offend Me
@@ -9824,9 +10183,20 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Micah
     bible_ref_type: example
+  - bible_ref: ROM 1:32
+    bible_ref_positive_negative: negative
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Paul
+    bible_ref_type: indirect
+  questions:
+  - 'Who do you want as your worst enemy: the world or God?'
 - step: '51'
   category: The Word and Will of God & Messiah
   title_en: Take My yoke upon you and learn from Me, for I am gentle and lowly in heart, and you will find rest for your souls
+  quote: Jesus is the beast of burden that wants to form that team with us
+  quote_source: broedersinchristus.nl
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -9996,9 +10366,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Do you experience that if you follow His commandments, you will get peace for your soul?
+  - Do you experience that you are in a team with Jesus?
 - step: '52'
   category: Godliness, Holiness & Righteousness
   title_en: Calm words are a tree of life
+  quote: Words which do not give the light of Christ increase the darkness
+  quote_source: Mother Teresa
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -10403,6 +10778,10 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: James and Peter
     bible_ref_type: study
+  questions:
+  - Are you seeking God's guidance or seeking God's approval for your plan?
+  - Sins can hinder you from hearing God's voice. Will you bring your sins into the light?
+  - What Bible examples inspire you to listen to God's will?
 - step: '54'
   category: Governing & Governing Authorities
   title_en: Give to the emperor what is from the emperor, and to God what is from God
@@ -10593,9 +10972,17 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: duplicate
+  questions:
+  - Jesus  talks  much  about  the  Kingdom  of  God  in  His  ministry.  What is the Kingdom of God, and what does it mean to receive it?
+  - What characteristics of children does Jesus want His disciples to recognize and emulate in receiving His Kingdom?
+  - What would it look like in your work, finances, relationships, and neighborhood to receive the Kingdom of God like a child?
+  - Why  is  receiving  Jesus  and  His  Kingdom  better  than  anything  this world has to offer?
 - step: '56'
   category: Marriage & Family
   title_en: Whoso shall receive one such little child in my name receiveth me
+  title_negative_en: Take heed that ye despise not one of these little ones
+  quote: Children are not a distraction from more important work. They are the most important work.
+  quote_source: C.S. Lewis
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -10772,6 +11159,8 @@
 - step: '58'
   category: The Word and Will of God & Messiah
   title_en: Blessed are they that hear the word of God, and keep it
+  quote: "Can I take scripture just as seriously as I take my mathematics? \r\nDo I trust the Lord enough to stand the time and wait for the Lord for Him to speak?"
+  quote_source: John Lennox
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -10787,6 +11176,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: ''
     bible_ref_positive_negative: ''
     bible_ref_ot_nr: ''
@@ -10983,6 +11379,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How often do you read your Bible?
+  - Once you know what He says, can you trust it?
 - step: '59'
   category: Prioritization & Acquisition of Wealth & Possessions
   title_en: Take heed, and beware of covetousness
@@ -11085,6 +11484,8 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Do you recognize one of the symptoms for greed mentioned in the description?
 - step: '60'
   category: Days & Seasons
   title_en: Look forward to the wedding of the Lamb
@@ -11236,6 +11637,8 @@
 - step: '62'
   category: Way of Life
   title_en: In every thing give thanks
+  quote: It is not happiness that makes you grateful, but gratitude makes you happy
+  quote_source: Maarten Bruynes
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -11481,8 +11884,10 @@
     bible_ref_type: wisdom
 - step: '64'
   category: Neighbours & Brothers
-  title_en: Many that are first shall be last; and the last shall be first
+  title_en: Serve your neighbor
   title_negative_en: For whosoever exalteth himself shall be abased
+  quote: Many that are first shall be last; and the last shall be first
+  quote_source: Jesus of Nazareth
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -11739,6 +12144,8 @@
 - step: '65'
   category: God & Yeshua
   title_en: Have faith in God
+  quote: Fear is the glue that keeps you stuck. Faith is the solvent that sets you free.
+  quote_source: Shannon L. Alder
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -11887,9 +12294,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - How do you know what somebody believes in?
+  - What do you think believe is all about?
 - step: '66'
   category: God & Yeshua
   title_en: You shall love the LORD your God with all your heart, with all your soul, with all your mind, and with all your strength
+  quote: Our body is a primary resource for the spiritual life
+  quote_source: Dallas Willard
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -12241,9 +12653,13 @@
     bible_ref_ot_rambam_title: To affix the mezuzah to the doorposts and gates of your house
     bible_ref_author: Moses
     bible_ref_type: otlaw
+  questions:
+  - Do you truly love Jesus? If you did, how would you know?
 - step: '67'
   category: Neighbours & Brothers
   title_en: You shall love your neighbor as yourself
+  quote: Spread love everywhere you go. Let no one ever come to you without leaving happier
+  quote_source: Mother Teresa
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -12259,6 +12675,27 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: JHN 15:9-17
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -12385,9 +12822,14 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Are you willing to look around you on your way to ...?
+  - Are you willing to pay a price? What will it cost you?
+  - When have you been touched by the darkness?
 - step: '68'
   category: Tribulation & Adversity
-  title_en: Watch therefore for the coming of Jesus
+  title_en: Staying Alert, Being Ready and Being Watchful for the Signs and Moment of Jesus Return
+  title_negative_en: Take heed that no man deceive you.
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -12581,6 +13023,8 @@
 - step: '69'
   category: Spiritual Gifts
   title_en: Use your talents to honor the Father
+  quote: One of the greatest diseases is to be nobody to anybody
+  quote_source: Mother Teresa
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -12680,10 +13124,15 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - 'Do you pray: Lord, will you bless what I have sown? Or: Lord, what do you want me to sow?'
+  - What talents do you use to glorify the Father?
 - step: '70'
   category: Holy Spirit
   title_en: Trust that the Spirit will guide you
   title_negative_en: Do not worry about what to say
+  quote: Pray, and let God worry.
+  quote_source: Martin Luther
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -12846,6 +13295,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jehoshaphat
     bible_ref_type: study
+  questions:
+  - Are there any unconfessed sins that hinder you from hearing His voice?
+  - Imagine yourself on trial for your faith
 - step: '71'
   category: God & Yeshua
   title_en: Celebrate the Lord’s supper in remembrance of Me
@@ -12930,6 +13382,8 @@
 - step: '72'
   category: Instructing, Correcting, Rebuking & Judging
   title_en: Strengthen your brethren
+  quote: Look for an opportunity to be a Barnabas, an encourager. There are undoubtedly many people in your path today that need some encouragement. It’s an important ministry
+  quote_source: Jeff Syverson
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -13162,6 +13616,9 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Have you met someone like Jonathan, who visited you to encourage you to put your faith in God?
+  - Read deut 3:28. Who can be your Joshua?
 - step: '73'
   category: Godliness, Holiness & Righteousness
   title_en: He that abideth in me, and I in him, the same bringeth forth much fruit
@@ -13233,6 +13690,8 @@
 - step: '74'
   category: Prayer & Worship
   title_en: We are called to glorify the Name of God in Christ Jesus!
+  quote: God is most glorified in us, when we are most satisfied in Him
+  quote_source: John Piper
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -13248,6 +13707,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Jesus
     bible_ref_type: primary
+  - bible_ref: ''
+    bible_ref_positive_negative: ''
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: ''
+    bible_ref_type: ''
   - bible_ref: PSA 72:18-19
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -13289,6 +13755,13 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Isaiah
+    bible_ref_type: direct
+  - bible_ref: MAT 15:8-9
+    bible_ref_positive_negative: negative
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: Jesus
     bible_ref_type: direct
   - bible_ref: JHN 7:18
     bible_ref_positive_negative: both
@@ -13367,6 +13840,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: HEERE
     bible_ref_type: indirect
+  - bible_ref: PSA 51:8
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: David
+    bible_ref_type: indirect
   - bible_ref: PSA 92:1-6
     bible_ref_positive_negative: positive
     bible_ref_ot_nr: ''
@@ -13380,6 +13860,13 @@
     bible_ref_ot_rambam_id: ''
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Unknown
+    bible_ref_type: indirect
+  - bible_ref: PSA 147:11
+    bible_ref_positive_negative: positive
+    bible_ref_ot_nr: ''
+    bible_ref_ot_rambam_id: ''
+    bible_ref_ot_rambam_title: ''
+    bible_ref_author: David
     bible_ref_type: indirect
   - bible_ref: ISA 60:21
     bible_ref_positive_negative: positive
@@ -13493,9 +13980,13 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Paul
     bible_ref_type: study
+  questions:
+  - Wat is the Joy of God Himself?
 - step: '75'
   category: Ministering, Discipling & Teaching
   title_en: Feed My sheep
+  quote: Lead from the back — and let others believe they are in front.
+  quote_source: Nelson Mandela
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -13661,6 +14152,8 @@
 - step: '76'
   category: Ministering, Discipling & Teaching
   title_en: 'Go therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you'
+  quote: Discipleship is imitation, it is deeply imitating
+  quote_source: Tomas a Kempis
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
@@ -13809,9 +14302,16 @@
     bible_ref_ot_rambam_title: ''
     bible_ref_author: Solomon
     bible_ref_type: wisdom
+  questions:
+  - Are you a disciple?
+  - Could you still be a disciple today? If so, how would that look like? If not, why not?
+  - What do you think is a disciple?
+  - What is discipleship about?
 - step: '77'
   category: God & Yeshua
   title_en: And, behold, I am with you always, even unto the end of the world
+  quote: No matter who you are, no matter what you’re going through, God knows it. He is with you. He is going to pull you through
+  quote_source: Nick Vujicic
   bible_refs:
   - bible_ref: ''
     bible_ref_positive_negative: ''
